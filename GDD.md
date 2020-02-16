@@ -20,3 +20,14 @@ Once  at point B, players will face either a boss or enemies horde challenge. It
 3. **Replayable.** The player must have an incentive to keep playing the game after completing it. Increasing the difficulty each time it is replayed, the player can still feel challenged although he would have already completed it.
 4. **Good to play with a friend, but even better with three friends.** The game has to be thought to be played with 2, 3 or 4 players. Enemies statistics have to be dependent on the amount of players there are; this way anyone can play it just one friend and have a good experience. When played with more friends, the challenge is bigger due to the increase on the statistics, but at the same time the combination of attacks and abilities can make it more enjoyable and if well played, a bit easier.
 5. **Based on The Witcher series.** The theme of the game (including characters and environments) have to be based on The Witcher series. The story of it has to be related somehow but does not need to be exactly the same.
+
+# Narrative
+## Methodology
+The target audience of this game is people who have seen **Netflix’s The Witcher**, but in a quick and easy to access multiplayer environment. With this in mind, we will focus on having iconic **characters**, **locales**, and **moments** of the series be portrayed on the game for the players to be part off. However, it will be a **spinoff **which doesn’t follow the character development of the show, as the 4 most iconic ones: Geralt, Yennefer, Jaskier, and Cirilla, will be fighting together throughout the entire game, something which they don’t do in the original source.
+
+To put the player into situation we will use **cinematics**, **dialogue**, and **environment elements** which will explain our own alternative storyline and contextualize what’s happening around the characters and their motivation for being part of the same team through this adventure.
+
+**Full Metal Furies**, **Magicka**, and **Castle Crashers**, all have a very brief introduction to the game’s world and story and very quickly let you off on your adventure to slay fiends, and we aim to do the same. If needed, we could reinforce it further with an **introduction cinematic**.
+
+## Storyline
+Short and simple, just the context for the cast being and fighting together. We could contextualize with either a common goal, like a greater evil such as the **Nilfgaardian Army**, or the motivations of a specific character, like Geralt having his horse **Roach **stolen, wanting to get it back, and the rest of the cast aiding him because of the relationship they have with him.
