@@ -33,25 +33,25 @@ To put the player into situation we will use **cinematics**, **dialogue**, and *
 Short and simple, just the context for the cast being and fighting together. We could contextualize with either a common goal, like a greater evil such as the **Nilfgaardian Army**, or the motivations of a specific character, like Geralt having his horse **Roach **stolen, wanting to get it back, and the rest of the cast aiding him because of the relationship they have with him.
 
 
-Camera
-Description
+# Camera
+## Description
 The camera proposed to be used in the game is a third-person isometric view, this will allow from two to four players at the same time on the screen while you see the enemies coming. The camera should have an angle of 60 degrees (or between 45 and 75).
 With this angle gap we have to balance between the mechanical optimism of a straight 90 degree overhead view, and the artistic depth of the characters and game feel. 
 (References from League of Legends, Heroes of the storm).
 
-Behavior
+## Behavior
 Dynamic: The camera could follow the playable characters and have them centered. 
 Zoom: The camera should zoom in/out if the characters are closer/further away from each other. Also could use zoom (mini-transition-like) if a priority target/boss comes in to the action or even to show where to go next. 
 Rotation:The camera could use rotation if needed to add depth to the design/art/narrative of the stage/scenario. 
 Static: There could be moments where the camera gets static for example: the boss fight. 
-Problems and solutions
+## Problems and solutions
 Player out camera: playing with the zoom should make this less likely. Even though the possibility persists. 
 Solutions: 
 An arrow pointing in the direction the player is (UI).
 Teleport to a centered position if too far/too much time out of camera. (Lego: Star Wars used this method).
 Players can not get out of the camera, invisible wall on its borders. This solution would be hard to pull with a dynamic camera.
 
-Stage Design
+# Stage Design
 Due to time constraints, and the frenetic pace of the game, stages will be extremely linear. There will be little to no room for exploration or explicit narrative. The design weight, therefore, relies on:
 Adapting the stages to characters’ progression. Fights cannot be nor feel the same, so they will have to be modified somehow each time players go through them. We should also play with the scenario’s obstacles in order to give birth to multiple outcomes when it comes to enemy pathing.
 Explaining the story through the environment. Each asset of the map will need to be there either for gameplay or narrative reasons.
@@ -59,12 +59,12 @@ Playing with the game’s pace without slowing it down a lot. We’ll need to le
  
 Star wars pacing graph
 
-References
+## References
 Castle Crashers and Diablo 3 Stages
 
 Our style of stages will be similar to castle crashers’, where there will be only one way to follow. The camera will be like Diablo III’s though, isometric. This will allow us to make travelling more interesting and play a little more with the environment and its elements. It will also make combat more fun, since aiming attacks will be more difficult.
 
-Events
+## Events
 The three core events will be:
 Travelling: Simply moving from one place to another uninterruptedly. Whenever players travel is when we should put more narrative-related elements in front of them. Since they won’t have any other distractions, they will be able to process it easily.
 Resting: This will be done in bonfires. Players will be able to recover their health there and revive there. Important storytelling aspects should be placed near bonfires, since players will stop near them for a while and feel attached to them.
@@ -74,19 +74,18 @@ Medium encounters: They will be used to present a greater challenge and generate
 Hard encounters: Hard encounters will be used to challenge players’ skills and prove them worthy of advancing.
 Deadly/Boss encounters: These will be the hardest encounters of the game. They will most likely be at the very end of each stage. If players don’t give their best and come up with good strategies, they will probably die, unable to beat the encounters. They could also be placed in the middle of long stages, with some sort of minibosses in them.
 
-Stage 1
-
+## Stage 1
 Geralt vs Ghouls Scenario (1x08) and Geralt vs Kikimora Scenario (1x01)
-Context
+### Context
 The first stage takes place right before the very start of the series, from the moment Geralt would enter the forest to when he kills the Kikimora.
-Setting
+### Setting
 Light in the forest is extremely dim. The only leaves players would see will be withered and lying on the moisty floor and trees will be, at least apparently, dead. The whole forest emits an aura of miasma. The only sources of light will be the Moonlight and bonfires. Ideally, the forest should be surrounded by a dense mist, constricted at the extremes of the screen so that it doesn’t disturb gameplay.
 Players will find parts of dismembered bodies and corpses everywhere, and a couple of “abandoned” settlements in which the victims had camped.
 
-Map
+### Map
 
 
-Breakdown
+### Breakdown
 Players will start right outside of the forest, where everything (terrain, light, vegetation…) will seem normal. Upon entering the forest, though, everything will change, as darkness and mist will slowly take over.
 It won’t take long for the party to start seeing the dismembered bodies, devoured by ghouls, from people who were trying to escape from the forest. This will start setting them up for the incoming encounter. By now, they will have gotten used to movement controls, and maybe even executed some attacks.
 Players will find 1-3 ghouls (just the right amount so that they can start getting used to combat) eating corpses, who will attack as soon as they notice them.
@@ -99,17 +98,17 @@ Players will fight some more monsters, just to keep the right pace.
 Second settlement, where players can rest before encountering the last challenge.
 Hard encounter, with a lot of enemies and dangerous combinations.
 Players will get to the lake and find the kikimora (boss). They will have to defeat it in order to finally beat the stage.
-Training Area
+## Training Area
 Before starting each stage, players will be dropped in a closed area with some dummy monsters that won’t move nor attack (won’t be displaced by attacks either), where they will be able to practice. In order to leave this area and start playing the stage, all players must press the start button.
-Progression System
+# Progression System
 Product requirements for the progression system:
 •    Infinite replayability based on progressive difficulties (the world scales with the player)
 •    Characters can be improved after each stage
 •    Accessible for new players
 Note: To generate infinite content, randomness is a core factor that we should consider on a small scale for small elements such as loot drop frequency or damage numbers. However, more impactful random elements like map variations suppose a hard technological challenge, therefore we are not aiming for these features but recognize the value they have in case development went particularly smooth and we had room for them.
 
-Progression Elements
-Target
+## Progression Elements
+### Target
 Player
 Player Skill: Guidable but not directly controllable. Increases his performance and demands challenges of exponential difficulty.
 Player Knowledge: Meta-knowledge. Simple game mechanics and little choice will quickly define a meta, a win strategy. Too complex and it goes against our design pillar for quick fun and easy understanding of the game. We must aim for a balance to stay faithful to our pillars but still have enough meaningful choices for the player to explore before discovering the perfect strategy, AKA the meta.
@@ -128,13 +127,13 @@ Speed
 Ability Energy
 Ultimate Charge
 
-Highly Considered
+### Highly Considered
 Gold: In-game currency dropped by enemies, used to acquire items, equipment, and cosmetics. It’s reason to exist is for players to have something to collect when moving around the map as they defeat mobs, and then invest for helpful or desired tools.
 Limitations: Having a currency implies a way to use it (shop), so it’s existence depends entirely on whether there is something of value to spend it on or not.
 
 Items: Objects which can be consumed by players for beneficial effects, on them or against enemies. Such can be acquired from a store or dropped by defeated foes.
 Limitations: There’s only so many progression systems that we can do in a given development time. Adding items wouldn’t be necessarily difficult, but the main focus for character progress has been deemed abilities and stats.
-Lowly Considered
+### Lowly Considered
 Equipment: Loot, items which can be equipped by characters to receive special status effects or other (semi)permanent improvements.
 Limitations: Equipment would require an inventory system, which even the simplest concept as a single object per character would imply some form of permanence and more balance issues to consider for characters acquiring these. Also, it’s preferable to have fewer, but polished features rather than many elements which add little to no depth to the game, and so the focus remains mainly on a ability-based progression system.
 
@@ -144,7 +143,7 @@ Limitations: Purely cosmetic with little to no impact on gameplay, otherwise it 
 Cosmetics: Equipment with only cosmetic value, not effect on gameplay.
 Limitations: It’s implementation changes nothing about how the game is played. It’s just eye candy, but such can make a clear difference between low level and high level characters, having a way to visually show progress and dedication.
 
-Player Profile Progression
+## Player Profile Progression
 There are different options to this: evolving a character (like Castle Crashers), a player profile (like Full Metal Furies), a global game state progress, or a mix of them. Since our game is aimed to be a quick, easy to play, local coop fun, we’ll go for character-based progress, meaning that it’s focused and saved on each separately, no matter the player who’s controlling it.
 
 Considering that this game is supposed to be quick, easy to learn, and local coop, the target audience will consist of small groups playing locally, each on their single copy of the game. Therefore, depending on the situation of the game owner, said players can shuffle with frequency and so each having their independent progress would be tedious and potentially result in great differences between the levels of characters depending on the frequency a person plays.
@@ -152,29 +151,29 @@ Considering that this game is supposed to be quick, easy to learn, and local coo
 If for any reason, like regular friends or family, there’s the need for a reseted game state to start over or player-focused progress, we could implement a multi-profile system, where each contains its individual progress for achievements, levels, characters, etc, allowing for the progress of more than one game state if individual players want to keep a progress of their own.
 Full Metal Furies, for example, does something similar as seen in the sample image where a “Squad” is an individual save of the progress for the 4 characters.
 
-Difficulty
-Progressive Challenge
+## Difficulty
+### Progressive Challenge
 The difficulty of the game will be measured by a difficulty factor, a number which will affect the amount, type, and stats of enemies. This number will be decided by the amount of players present and their current individual level in a directly proportional manner, like in Borderlands where every new player that joins the turf increases the difficulty slightly.
 
 Alternatively, we could have a stage-dependant difficulty and every time a cycle (3 map stages) is completed, a new difficulty is unlocked, tying the challenge to the current stage and amount of cycles completed rather than the character’s level. Monster Hunter does something similar by having the difficulty tied to the monster (game’s bosses) being hunted, with singleplayer and multiplayer stat variants of each, while Diablo 3 has a story of 4 acts which can be replayed several times, each with a new harder difficulty.
 
 Castle Crashers only has two difficulty levels: regular and insane, in the latter enemies have x10 health and do x10 damage compared to regular. However, they can afford such a system because they have a lengthy story which lasts longer with only two difficulty levels, while we only aim for 3 stages, but the idea of having a superdifficult spike for hardcore players looking for a challenge is interesting and we could implement it with relative ease.
-Team Level Inequality
+### Team Level Inequality
 Given the leveling system it’s inevitable that at some point there will be a situation where a character of high level will be playing with one of low level, or have at least a significant difference between their respective progress. In such case, we will set the game’s difficulty in the average level between all players and lower the result by a set percentage depending on the difference between the highest and the lowest levels present (about 20% decrease), as having strong players help their mates progress, even if it’s slightly boring for them, is preferable to have low level players struggle by having the difficulty severely increased by their high level companions.
 
 The mathematical formula for the calculation would look something like this.
 ((lvl1 + lvl2 + lvl3 + lvl4) / N players) - (Highest lvl - Lowest lvl)*0.2
 
-Player Characters
-Geralt
-Introduction
+# Player Characters
+# Geralt
+## Introduction
 Geralt of Rivia is a melee sword fighter that fulfils the role of tank of the team, doing sequences of hits generating combos and using his magic abilities to control huge crowds of enemies and buffs himself by drinking potions.
-Theme
+## Theme
 Geralt is the main character of the series, a lone wolf forced into company by destiny. Most of the time, he could be apathetic, cynical, and threatening but he is very protective and loyal to his friends and companions. He is kind and caring to the people he loves.
 As he has faced many creatures throughout his life, he is a great experienced swordfighter, with great knowledge of the different enemies he will encounter. Geralt will display a great skill with his sword. He will also use signs (little magic spells the witchers can use) and potions to complement his ability set and making him a complete warrior.
 
 
-Gameplay
+## Gameplay
 Geralt will be a tough warrior with many different melee attacks. He will always be in front of the team, tanking the enemies damage and not letting the rest of his companions take much damage. Apart from taking damage, he will also do tons of it. Executing combos with his light and heavy attacks is also really important because the outcome is a huge benefit in terms of enemy control. When he is on a pinch, Geralt can both run from combat and reposition with his pirouette or using his ultimate in middle combat to finish the enemies quickly. 
 
 Geralt will have a stamina counter to help the player control if the character has enough power to use his Aard Sign. This stamina bar will replenish with time.
@@ -184,48 +183,48 @@ For the idle animation we will use “Sword and shield idle stretching” as whi
 For the death animation we could use the “two handed sword death” both “falling forward” and “falling back”.
 
 
-Light Attack
+### Light Attack
 Geralt light attacks consist of one handed fast sword strikes. He will be able to chain them, creating a special more powerful attack at the end of the combo. 
 
 
 Option one combo end: after chaining some light strikes in a row, geralt will spin around, dealing damage to all the enemies surrounding him. 
 Option two combo end: after some normal light attacks, the next 3 ones will make geralt advance forward dealing a lot of damage to the enemies in front of him.
-Animation
+### Animation
 The animation for “sword and shield downwards slash” as it’s a basic one hand sword slash. For the first option of combo something like “sword and shield high attack” would work and ”sword and shield slash combo” is great for the second option combo. The combo animations have been modified by adding speed to the animation to make it more frenetic and fast attacks.
 
 
-Heavy Attack
+### Heavy Attack
 
 When Geralt does his heavy attacks, he grabs his sword with two hands, attacking slower but in a more powerful way. As with light attacks, chaining heavys create special effects.
 
 Option one combo end: he smashes the ground after a jump, dealing a great damage in front of him and stunning any enemies that are not dead.
 
 Version two combo end: Geralt slides through the enemies to get to their back and does a wide slash, executing enemies at low health in the arc of his sword strike.
-Animation
+### Animation
 
 For the heavy attack basic animation we will use “great sword downwards slash” and “great sword low slash”. The first option combo will be animated like “great sword jump attack” and the second one like “great sword slide attack”.
 
-Evade 
+### Evade 
 Geralt is a super agile fighter so he can do pirouettes like rolling on the ground to reposition him when on a pinch during combat.
 
 The animations’ name in mixamo is “sprint to forward roll to spinning”.
-Special Ability
+### Special Ability
 
 Geralt uses the Aard Sign. This magic sign used by witchers is a telekinetic pulse that can stun, push, repel the opponents and destroy the enemy defense.
 In the game, Geralt pushes a cone of enemies in front of him stunning them for a little time. It will be used when geralt is being approached by a huge amount of enemies.  He lifts his hand and does the sign without letting go of his sword so he can keep fighting right after that.
 
-Animation
+### Animation
 
 The animation for this ability will be “sword and shield spell casting” as he will be doing it while fighting with his sword. 
-Ultimate
+### Ultimate
 
 Witchers are known to drink potions to improve their physical and mental capacities. As an ultimate ability, Geralt takes a potion that makes him extremely powerful, increasing his stamina, endurance, damage and speed. He will have some visual changes to show the player that the potion effect is active. As witchers can’t take more than one potion in some time due to toxicity, the player will have a visible counter to show when he will be able to take the potion.
 
-Animation
+### Animation
 
 The animation is a mix between “drinking” + “sword and shield power up” to show the process of consuming the potion and obtaining the power. The visual changes will appear during the second part of the animation.
-Additional Information
-Abilities Feedback
+## Additional Information
+### Abilities Feedback
 Geralt’s special ability it’s the Aard Sign. This ability will display an area in front of Geralt similar to this one below:
 
 Qiyana ultimate ability from League of Legends
@@ -234,7 +233,7 @@ Gerald’s ultimate ability is a power-up one, it won’t be a skillshot, so the
 
 Gragas W ability from League of Legends
 
-Particles
+### Particles
 Slash particles
 The three characters that use weapons (Geralt, Jaskier, Ciri) can use particles of slashes to make more visible the hit of the character. If the screen is too chaotic, different colors may be used to differentiate between players.
 
