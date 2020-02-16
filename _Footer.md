@@ -1,3 +1,1 @@
-test
-
-test 2 3 4
+This is the Footer. Whatever is written here will be shared at the end of all documents, so a link to return to the Home Wiki page or similar reorientation links and information should go here.
