@@ -1,1 +1,2 @@
-design group
+# Introduction
+This game is based on Netflix’s series, The Witcher. This series explores the legend of Geralt of Rivia and Princess Cirilla, who are linked by destiny to each other. The show follows the three main protagonists at different points of time, exploring events that shaped their characters, before eventually merging into a single timeline.
